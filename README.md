@@ -2,12 +2,15 @@
   <img src="https://img.shields.io/badge/Project-EcoTrack%20Carbon%20Footprint%20Tracker-green?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Tech-Node.js%20Express%20SQLite-blue?style=for-the-badge" />
   <img src="https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge" />
+  <br />
+  [Live Demo](https://corbon-footprint-tracker.vercel.app/) 🌐  
 </p>
 
 <h1 align="center">🌱 EcoTrack – Personal Carbon Footprint Tracker</h1>
 <p align="center">
 <strong>Empowering Individuals Towards a Greener Future</strong><br>
-A minimalistic web app to help users monitor, analyze, and reduce their daily carbon emissions.
+A minimalistic web app to help users monitor, analyze, and reduce their daily carbon emissions.  
+[Live Demo →](https://corbon-footprint-tracker.vercel.app/)
 </p>
 
 ---
@@ -18,6 +21,7 @@ A minimalistic web app to help users monitor, analyze, and reduce their daily ca
 GitHub: [@sameerkhuhro](https://github.com/sameerkhuhro)
 
 ---
+
 
 ## 🎯 Problem Statement
 The global challenge of **climate change** is worsened by individuals’ daily habits that contribute to **high carbon emissions** — often unknowingly.  
